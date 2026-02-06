@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="URIUtils_8h" kind="file" language="C++">
+    <compoundname>URIUtils.h</compoundname>
+    <includes local="no">string</includes>
+    <includes local="no">vector</includes>
+    <incdepgraph>
+      <node id="2">
+        <label>string</label>
+      </node>
+      <node id="3">
+        <label>vector</label>
+      </node>
+      <node id="1">
+        <label>iDynTree/URIUtils.h</label>
+        <link refid="URIUtils_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <innernamespace refid="namespaceiDynTree">iDynTree</innernamespace>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="URIUtils_8h_1a15760ac7ea15adbf290f27bbf00a8b3b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::string</type>
+        <definition>std::string iDynTree::resolveURI</definition>
+        <argsstring>(const std::string &amp;uri, const std::vector&lt; std::string &gt; &amp;packageDirs={})</argsstring>
+        <name>resolveURI</name>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>uri</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; std::string &gt; &amp;</type>
+          <declname>packageDirs</declname>
+          <defval>{}</defval>
+        </param>
+        <briefdescription>
+<para>Resolve a URI (such as package:// or model://) to an absolute path on the local file system. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function resolves URIs with package:// or model:// prefixes by searching for the file using the paths specified in the packageDirs vector or, if empty, in the &quot;GZ_SIM_RESOURCE_PATH&quot;, &quot;GAZEBO_MODEL_PATH&quot;, &quot;ROS_PACKAGE_PATH&quot; and &quot;AMENT_PREFIX_PATH&quot; environmental variables.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>uri</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The URI to resolve (e.g., &quot;package://MyPackage/models/model.urdf&quot;) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>packageDirs</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Optional vector of directories to search for packages. If empty, environment variables will be used. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The absolute path to the file on the local file system. If the file cannot be resolved, the original URI is returned.</para>
+</simplesect>
+Example: If the URI is &quot;package://iCub/robots/iCubGazeboV3/model.urdf&quot; and the iCub package is found in &quot;/usr/local/share/iCub&quot;, the function will return: &quot;/usr/local/share/iCub/robots/iCubGazeboV3/model.urdf&quot; </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/URIUtils.h" line="32" column="13" declfile="iDynTree/URIUtils.h" declline="32" declcolumn="13"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="iDynTree/URIUtils.h"/>
+  </compounddef>
+</doxygen>

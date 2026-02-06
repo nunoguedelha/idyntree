@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="Position_8h" kind="file" language="C++">
+    <compoundname>Position.h</compoundname>
+    <includes refid="Rotation_8h" local="no">iDynTree/Rotation.h</includes>
+    <includes local="no">string</includes>
+    <includedby refid="BoundingBoxHelpers_8h" local="no">iDynTree/BoundingBoxHelpers.h</includedby>
+    <includedby refid="ConvexHullHelpers_8h" local="no">iDynTree/ConvexHullHelpers.h</includedby>
+    <includedby refid="ContactWrench_8h" local="no">iDynTree/ContactWrench.h</includedby>
+    <includedby refid="Visualizer_8h" local="no">iDynTree/Visualizer.h</includedby>
+    <includedby refid="skinDynLibConversionsImplementation_8h" local="no">iDynTree/skinDynLibConversionsImplementation.h</includedby>
+    <includedby refid="Axis_8h" local="no">iDynTree/Axis.h</includedby>
+    <includedby refid="Core_2Position_8h" local="no">iDynTree/Core/Position.h</includedby>
+    <includedby refid="Core_2PositionRaw_8h" local="no">iDynTree/Core/PositionRaw.h</includedby>
+    <includedby refid="PositionRaw_8h" local="no">iDynTree/PositionRaw.h</includedby>
+    <includedby refid="SpatialVector_8h" local="yes">iDynTree/SpatialVector.h</includedby>
+    <includedby refid="Transform_8h" local="no">iDynTree/Transform.h</includedby>
+    <includedby refid="BerdyHelper_8h" local="no">iDynTree/BerdyHelper.h</includedby>
+    <includedby refid="ExternalWrenchesEstimation_8h" local="no">iDynTree/ExternalWrenchesEstimation.h</includedby>
+    <includedby refid="JointElement_8h" local="no">private/JointElement.h</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>string</label>
+      </node>
+      <node id="1">
+        <label>iDynTree/Position.h</label>
+        <link refid="Position_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classiDynTree_1_1Position" prot="public">iDynTree::Position</innerclass>
+    <innernamespace refid="namespaceiDynTree">iDynTree</innernamespace>
+      <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Position_8h_1a09382f6e994fb0a1b7c916d69c2ded0e" prot="public" static="no">
+        <type>Position</type>
+        <definition>typedef Position iDynTree::PositionRaw</definition>
+        <argsstring></argsstring>
+        <name>PositionRaw</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/Position.h" line="110" column="18" bodyfile="iDynTree/Position.h" bodystart="110" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="iDynTree/Position.h"/>
+  </compounddef>
+</doxygen>

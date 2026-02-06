@@ -1,0 +1,901 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+  <compounddef id="EigenHelpers_8h" kind="file" language="C++">
+    <compoundname>EigenHelpers.h</compoundname>
+    <includes local="no">cstddef</includes>
+    <includes local="no">Eigen/Dense</includes>
+    <includes refid="MatrixDynSize_8h" local="no">iDynTree/MatrixDynSize.h</includes>
+    <includes refid="MatrixFixSize_8h" local="no">iDynTree/MatrixFixSize.h</includes>
+    <includes refid="SpatialForceVector_8h" local="no">iDynTree/SpatialForceVector.h</includes>
+    <includes refid="SpatialMotionVector_8h" local="no">iDynTree/SpatialMotionVector.h</includes>
+    <includes refid="Transform_8h" local="no">iDynTree/Transform.h</includes>
+    <includes refid="Utils_8h" local="no">iDynTree/Utils.h</includes>
+    <includes refid="VectorDynSize_8h" local="no">iDynTree/VectorDynSize.h</includes>
+    <includes refid="VectorFixSize_8h" local="no">iDynTree/VectorFixSize.h</includes>
+    <includes refid="SparseMatrix_8h" local="no">iDynTree/SparseMatrix.h</includes>
+    <includedby refid="Core_2EigenHelpers_8h" local="no">iDynTree/Core/EigenHelpers.h</includedby>
+    <includedby refid="PrivateUtils_8h" local="no">iDynTree/PrivateUtils.h</includedby>
+    <includedby refid="AttitudeEstimatorUtils_8h" local="no">iDynTree/AttitudeEstimatorUtils.h</includedby>
+    <includedby refid="GravityCompensationHelpers_8h" local="no">iDynTree/GravityCompensationHelpers.h</includedby>
+    <includedby refid="KalmanFilter_8h" local="no">iDynTree/KalmanFilter.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>iDynTree/EigenHelpers.h</label>
+        <link refid="EigenHelpers_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>Eigen/Dense</label>
+      </node>
+      <node id="2">
+        <label>cstddef</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structiDynTree_1_1is__sparsematrix" prot="public">iDynTree::is_sparsematrix</innerclass>
+    <innerclass refid="structiDynTree_1_1is__sparsematrix_3_01iDynTree_1_1SparseMatrix_3_01ordering_01_4_01_4" prot="public">iDynTree::is_sparsematrix&lt; iDynTree::SparseMatrix&lt; ordering &gt; &gt;</innerclass>
+    <innernamespace refid="namespaceiDynTree">iDynTree</innernamespace>
+      <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="EigenHelpers_8h_1acad81b92d9885b5eec826b3066af8960" prot="public" static="no">
+        <type>Eigen::Map&lt; Eigen::VectorXd &gt;</type>
+        <definition>typedef Eigen::Map&lt;Eigen::VectorXd&gt; iDynTree::iDynTreeEigenVector</definition>
+        <argsstring></argsstring>
+        <name>iDynTreeEigenVector</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="27" column="20" bodyfile="iDynTree/EigenHelpers.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="EigenHelpers_8h_1a60faf8b72189d4496f7b7920d5ea3b01" prot="public" static="no">
+        <type>Eigen::Map&lt; const Eigen::VectorXd &gt;</type>
+        <definition>typedef Eigen::Map&lt;const Eigen::VectorXd&gt; iDynTree::iDynTreeEigenConstVector</definition>
+        <argsstring></argsstring>
+        <name>iDynTreeEigenConstVector</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="28" column="20" bodyfile="iDynTree/EigenHelpers.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="EigenHelpers_8h_1a3224b3d75df53227d31affae382f971b" prot="public" static="no">
+        <type>Eigen::Matrix&lt; double, Eigen::Dynamic, Eigen::Dynamic, Eigen::RowMajor &gt;</type>
+        <definition>typedef Eigen::Matrix&lt;double, Eigen::Dynamic, Eigen::Dynamic, Eigen::RowMajor&gt; iDynTree::iDynTreeEigenMatrix</definition>
+        <argsstring></argsstring>
+        <name>iDynTreeEigenMatrix</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="29" column="23" bodyfile="iDynTree/EigenHelpers.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="EigenHelpers_8h_1a988789ff476b417c4a9cd215bf713c86" prot="public" static="no">
+        <type>const Eigen::Matrix&lt; double, Eigen::Dynamic, Eigen::Dynamic, Eigen::RowMajor &gt;</type>
+        <definition>typedef const Eigen::Matrix&lt;double, Eigen::Dynamic, Eigen::Dynamic, Eigen::RowMajor&gt; iDynTree::iDynTreeEigenConstMatrix</definition>
+        <argsstring></argsstring>
+        <name>iDynTreeEigenConstMatrix</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="31" column="5" bodyfile="iDynTree/EigenHelpers.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="EigenHelpers_8h_1a26eec6588ddf3f8a8546b9f7899590eb" prot="public" static="no">
+        <type>Eigen::Map&lt; iDynTreeEigenMatrix &gt;</type>
+        <definition>typedef Eigen::Map&lt;iDynTreeEigenMatrix&gt; iDynTree::iDynTreeEigenMatrixMap</definition>
+        <argsstring></argsstring>
+        <name>iDynTreeEigenMatrixMap</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="32" column="20" bodyfile="iDynTree/EigenHelpers.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="EigenHelpers_8h_1a2b2522205c120424f4e8740b30bad6aa" prot="public" static="no">
+        <type>Eigen::Map&lt; iDynTreeEigenConstMatrix &gt;</type>
+        <definition>typedef Eigen::Map&lt;iDynTreeEigenConstMatrix&gt; iDynTree::iDynTreeEigenConstMatrixMap</definition>
+        <argsstring></argsstring>
+        <name>iDynTreeEigenConstMatrixMap</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="33" column="20" bodyfile="iDynTree/EigenHelpers.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      </sectiondef>
+      <sectiondef kind="func">
+      <memberdef kind="function" id="EigenHelpers_8h_1a5481a54f7c787fd4cf55a0f5fd21bbb0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Eigen::Map&lt; Eigen::VectorXd &gt;</type>
+        <definition>Eigen::Map&lt;Eigen::VectorXd&gt; iDynTree::toEigen</definition>
+        <argsstring>(VectorDynSize &amp;vec)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>VectorDynSize &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="47" column="19" bodyfile="iDynTree/EigenHelpers.h" bodystart="47" bodyend="50"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1aeb13870cd5128cb3eec9c9566d24c539" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Eigen::Map&lt; Eigen::Matrix&lt; double, Eigen::Dynamic, Eigen::Dynamic, Eigen::RowMajor &gt; &gt;</type>
+        <definition>Eigen::Map&lt;Eigen::Matrix&lt;double, Eigen::Dynamic, Eigen::Dynamic, Eigen::RowMajor&gt; &gt; iDynTree::toEigen</definition>
+        <argsstring>(MatrixDynSize &amp;mat)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>MatrixDynSize &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="53" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="53" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a3f48b18c53414248343c3adaf5db988c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Eigen::Map&lt; const Eigen::VectorXd &gt;</type>
+        <definition>Eigen::Map&lt;const Eigen::VectorXd&gt; iDynTree::toEigen</definition>
+        <argsstring>(const VectorDynSize &amp;vec)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>const VectorDynSize &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="61" column="19" bodyfile="iDynTree/EigenHelpers.h" bodystart="61" bodyend="64"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a3d1f28b899ee110b8af0c92c9945455c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Eigen::Map&lt; const Eigen::VectorXd &gt;</type>
+        <definition>Eigen::Map&lt; Eigen::VectorXd &gt; iDynTree::toEigen</definition>
+        <argsstring>(Span&lt; const double &gt; vec)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>Span&lt; const double &gt;</type>
+          <declname>vec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="67" column="19" bodyfile="iDynTree/EigenHelpers.h" bodystart="67" bodyend="70"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a529708f2899d75d6491fce5823c6c069" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Eigen::Map&lt; const Eigen::Matrix&lt; double, Eigen::Dynamic, Eigen::Dynamic, Eigen::RowMajor &gt;, 0, Eigen::Stride&lt; Eigen::Dynamic, Eigen::Dynamic &gt; &gt;</type>
+        <definition>Eigen::Map&lt;const Eigen::Matrix&lt;double, Eigen::Dynamic, Eigen::Dynamic, Eigen::RowMajor&gt;, 0, Eigen::Stride&lt;Eigen::Dynamic, Eigen::Dynamic&gt; &gt; iDynTree::toEigen</definition>
+        <argsstring>(const MatrixView&lt; const double &gt; &amp;mat)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>const MatrixView&lt; const double &gt; &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="80" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="80" bodyend="127"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a0007fc5ab429e207c6244ac715f82dc0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Eigen::Map&lt; Eigen::Matrix&lt; double, Eigen::Dynamic, Eigen::Dynamic, Eigen::RowMajor &gt;, 0, Eigen::Stride&lt; Eigen::Dynamic, Eigen::Dynamic &gt; &gt;</type>
+        <definition>Eigen::Map&lt;Eigen::Matrix&lt;double, Eigen::Dynamic, Eigen::Dynamic, Eigen::RowMajor&gt;, 0, Eigen::Stride&lt;Eigen::Dynamic, Eigen::Dynamic&gt; &gt; iDynTree::toEigen</definition>
+        <argsstring>(const MatrixView&lt; double &gt; &amp;mat)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>const MatrixView&lt; double &gt; &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="132" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="132" bodyend="179"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a996cf2353b8329c594a4f547744fa4be" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Eigen::Map&lt; const Eigen::Matrix&lt; double, Eigen::Dynamic, Eigen::Dynamic, Eigen::RowMajor &gt; &gt;</type>
+        <definition>Eigen::Map&lt;const Eigen::Matrix&lt;double, Eigen::Dynamic, Eigen::Dynamic, Eigen::RowMajor&gt; &gt; iDynTree::toEigen</definition>
+        <argsstring>(const MatrixDynSize &amp;mat)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>const MatrixDynSize &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="184" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="184" bodyend="190"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a7eba57262b432e1665d8cf0328f075a3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>unsigned int</type>
+            <declname>VecSize</declname>
+            <defname>VecSize</defname>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Map&lt; Eigen::Matrix&lt; double, VecSize, 1 &gt; &gt;</type>
+        <definition>Eigen::Map&lt;Eigen::Matrix&lt;double, VecSize, 1&gt; &gt; iDynTree::toEigen</definition>
+        <argsstring>(VectorFixSize&lt; VecSize &gt; &amp;vec)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>VectorFixSize&lt; VecSize &gt; &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="194" column="19" bodyfile="iDynTree/EigenHelpers.h" bodystart="194" bodyend="197"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a17c2608783495c4ce17c3f4f28af14a7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>unsigned int</type>
+            <declname>VecSize</declname>
+            <defname>VecSize</defname>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Map&lt; const Eigen::Matrix&lt; double, VecSize, 1 &gt; &gt;</type>
+        <definition>Eigen::Map&lt;const Eigen::Matrix&lt;double, VecSize, 1&gt; &gt; iDynTree::toEigen</definition>
+        <argsstring>(const VectorFixSize&lt; VecSize &gt; &amp;vec)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>const VectorFixSize&lt; VecSize &gt; &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="201" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="201" bodyend="204"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a8e0c981e7a63b320efd9390db164242f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>unsigned int</type>
+            <declname>nRows</declname>
+            <defname>nRows</defname>
+          </param>
+          <param>
+            <type>unsigned int</type>
+            <declname>nCols</declname>
+            <defname>nCols</defname>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Map&lt; Eigen::Matrix&lt; double, nRows, nCols, Eigen::RowMajor &gt; &gt;</type>
+        <definition>Eigen::Map&lt;Eigen::Matrix&lt;double, nRows, nCols, Eigen::RowMajor&gt; &gt; iDynTree::toEigen</definition>
+        <argsstring>(MatrixFixSize&lt; nRows, nCols &gt; &amp;mat)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>MatrixFixSize&lt; nRows, nCols &gt; &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="208" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="208" bodyend="211"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a3fe7de9d5634446949f0c663f9c73034" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>unsigned int</type>
+            <declname>nRows</declname>
+            <defname>nRows</defname>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Map&lt; Eigen::Matrix&lt; double, nRows, 1 &gt; &gt;</type>
+        <definition>Eigen::Map&lt;Eigen::Matrix&lt;double, nRows, 1&gt; &gt; iDynTree::toEigen</definition>
+        <argsstring>(MatrixFixSize&lt; nRows, 1 &gt; &amp;mat)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>MatrixFixSize&lt; nRows, 1 &gt; &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="214" column="19" bodyfile="iDynTree/EigenHelpers.h" bodystart="214" bodyend="217"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a3977bb029d435703aa123e215c2e2a02" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>unsigned int</type>
+            <declname>nCols</declname>
+            <defname>nCols</defname>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Map&lt; Eigen::Matrix&lt; double, 1, nCols &gt; &gt;</type>
+        <definition>Eigen::Map&lt;Eigen::Matrix&lt;double, 1, nCols&gt; &gt; iDynTree::toEigen</definition>
+        <argsstring>(MatrixFixSize&lt; 1, nCols &gt; &amp;mat)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>MatrixFixSize&lt; 1, nCols &gt; &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="220" column="19" bodyfile="iDynTree/EigenHelpers.h" bodystart="220" bodyend="223"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a34177b5a60c9f3dc3396d844dde42093" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>unsigned int</type>
+            <declname>nRows</declname>
+            <defname>nRows</defname>
+          </param>
+          <param>
+            <type>unsigned int</type>
+            <declname>nCols</declname>
+            <defname>nCols</defname>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Map&lt; const Eigen::Matrix&lt; double, nRows, nCols, Eigen::RowMajor &gt; &gt;</type>
+        <definition>Eigen::Map&lt;const Eigen::Matrix&lt;double, nRows, nCols, Eigen::RowMajor&gt; &gt; iDynTree::toEigen</definition>
+        <argsstring>(const MatrixFixSize&lt; nRows, nCols &gt; &amp;mat)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>const MatrixFixSize&lt; nRows, nCols &gt; &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="227" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="227" bodyend="230"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a4190a56d86c4a75330bba0f751849d1c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>const Eigen::Matrix&lt; double, 6, 1 &gt;</type>
+        <definition>const Eigen::Matrix&lt;double, 6, 1&gt; iDynTree::toEigen</definition>
+        <argsstring>(const SpatialMotionVector &amp;vec)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>const SpatialMotionVector &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="233" column="28" bodyfile="iDynTree/EigenHelpers.h" bodystart="233" bodyend="241"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1ad5cf1d277ad40c270f897c28ba1fa5a3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>const Eigen::Matrix&lt; double, 6, 1 &gt;</type>
+        <definition>const Eigen::Matrix&lt;double, 6, 1&gt; iDynTree::toEigen</definition>
+        <argsstring>(const SpatialForceVector &amp;vec)</argsstring>
+        <name>toEigen</name>
+        <param>
+          <type>const SpatialForceVector &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="243" column="28" bodyfile="iDynTree/EigenHelpers.h" bodystart="243" bodyend="251"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1acf2d7088e9fd094e6aa9c79bd4364b69" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void iDynTree::fromEigen</definition>
+        <argsstring>(SpatialMotionVector &amp;vec, const Eigen::Matrix&lt; double, 6, 1 &gt; &amp;eigVec)</argsstring>
+        <name>fromEigen</name>
+        <param>
+          <type>SpatialMotionVector &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <param>
+          <type>const Eigen::Matrix&lt; double, 6, 1 &gt; &amp;</type>
+          <declname>eigVec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="254" column="13" bodyfile="iDynTree/EigenHelpers.h" bodystart="254" bodyend="258"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a1943bf2f7027929dd5a9203b35d60b82" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void iDynTree::fromEigen</definition>
+        <argsstring>(SpatialForceVector &amp;vec, const Eigen::Matrix&lt; double, 6, 1 &gt; &amp;eigVec)</argsstring>
+        <name>fromEigen</name>
+        <param>
+          <type>SpatialForceVector &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <param>
+          <type>const Eigen::Matrix&lt; double, 6, 1 &gt; &amp;</type>
+          <declname>eigVec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="260" column="13" bodyfile="iDynTree/EigenHelpers.h" bodystart="260" bodyend="264"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1ad32fda4b9fa803472c83dea084ec14d8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void iDynTree::fromEigen</definition>
+        <argsstring>(Transform &amp;trans, const Eigen::Matrix4d &amp;eigMat)</argsstring>
+        <name>fromEigen</name>
+        <param>
+          <type>Transform &amp;</type>
+          <declname>trans</declname>
+        </param>
+        <param>
+          <type>const Eigen::Matrix4d &amp;</type>
+          <declname>eigMat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="266" column="13" bodyfile="iDynTree/EigenHelpers.h" bodystart="266" bodyend="276"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1ae5b49ed3e6ce87e8262be598d41b01bb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class Derived</type>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Matrix&lt; typename Derived::Scalar, 3, 3, Eigen::RowMajor &gt;</type>
+        <definition>Eigen::Matrix&lt;typename Derived::Scalar, 3, 3, Eigen::RowMajor&gt; iDynTree::skew</definition>
+        <argsstring>(const Eigen::MatrixBase&lt; Derived &gt; &amp;vec)</argsstring>
+        <name>skew</name>
+        <param>
+          <type>const Eigen::MatrixBase&lt; Derived &gt; &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="280" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="280" bodyend="293"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a8e4347585aaeb967bfb2916b135b9357" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class Derived</type>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Matrix&lt; typename Derived::Scalar, 3, 1 &gt;</type>
+        <definition>Eigen::Matrix&lt;typename Derived::Scalar, 3, 1&gt; iDynTree::unskew</definition>
+        <argsstring>(const Eigen::MatrixBase&lt; Derived &gt; &amp;mat)</argsstring>
+        <name>unskew</name>
+        <param>
+          <type>const Eigen::MatrixBase&lt; Derived &gt; &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="296" column="22" bodyfile="iDynTree/EigenHelpers.h" bodystart="296" bodyend="301"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1afdc6aa2eb9f7336bab5dcc93ce434d69" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class Derived</type>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Matrix&lt; typename Derived::Scalar, 4, 4, Eigen::RowMajor &gt;</type>
+        <definition>Eigen::Matrix&lt;typename Derived::Scalar, 4, 4, Eigen::RowMajor&gt; iDynTree::wedge6dTo4x4d</definition>
+        <argsstring>(const Eigen::MatrixBase&lt; Derived &gt; &amp;vec)</argsstring>
+        <name>wedge6dTo4x4d</name>
+        <param>
+          <type>const Eigen::MatrixBase&lt; Derived &gt; &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <briefdescription>
+<para>Convert a spatial motion vector to its 4x4 matrix representation (wedge operator) For a spatial motion vector [v; ω], the wedge is [ω^, v; 0, 0]. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="309" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="309" bodyend="326"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1aa729e01f528b84f9abd8029f3a05bc4f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class Derived</type>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Matrix&lt; typename Derived::Scalar, 6, 1 &gt;</type>
+        <definition>Eigen::Matrix&lt;typename Derived::Scalar, 6, 1&gt; iDynTree::vee4x4dTo6d</definition>
+        <argsstring>(const Eigen::MatrixBase&lt; Derived &gt; &amp;mat)</argsstring>
+        <name>vee4x4dTo6d</name>
+        <param>
+          <type>const Eigen::MatrixBase&lt; Derived &gt; &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <briefdescription>
+<para>Convert a 4x4 matrix to a spatial motion vector (vee operator) This is the inverse of the wedge operator For a 4x4 matrix [ω^, v; 0, 0], the vee is [v; ω]. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="335" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="335" bodyend="346"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1ab923f233e9624344a28e361ddc2c4c10" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>unsigned int</type>
+            <declname>nRows</declname>
+            <defname>nRows</defname>
+          </param>
+          <param>
+            <type>unsigned int</type>
+            <declname>nCols</declname>
+            <defname>nCols</defname>
+          </param>
+          <param>
+            <type>typename iDynTreeMatrixType</type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>void iDynTree::setSubMatrix</definition>
+        <argsstring>(iDynTreeMatrixType &amp;mat, const IndexRange rowRange, const IndexRange colRange, const MatrixFixSize&lt; nRows, nCols &gt; &amp;subMat)</argsstring>
+        <name>setSubMatrix</name>
+        <param>
+          <type>iDynTreeMatrixType &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>rowRange</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>colRange</declname>
+        </param>
+        <param>
+          <type>const MatrixFixSize&lt; nRows, nCols &gt; &amp;</type>
+          <declname>subMat</declname>
+        </param>
+        <briefdescription>
+<para>Submatrix helpers. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="352" column="13" bodyfile="iDynTree/EigenHelpers.h" bodystart="352" bodyend="365"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a46433c21ed1226e759f6d2471731ff20" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename iDynTreeMatrixType</type>
+          </param>
+          <param>
+            <type>typename EigMatType</type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>void iDynTree::setSubMatrix</definition>
+        <argsstring>(iDynTreeMatrixType &amp;mat, const IndexRange rowRange, const IndexRange colRange, const EigMatType &amp;subMat)</argsstring>
+        <name>setSubMatrix</name>
+        <param>
+          <type>iDynTreeMatrixType &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>rowRange</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>colRange</declname>
+        </param>
+        <param>
+          <type>const EigMatType &amp;</type>
+          <declname>subMat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="368" column="13" bodyfile="iDynTree/EigenHelpers.h" bodystart="368" bodyend="379"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a15eb97c903bd5a5a44d7b36997a383f4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename iDynTreeMatrixType</type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>void iDynTree::setSubMatrix</definition>
+        <argsstring>(iDynTreeMatrixType &amp;mat, const IndexRange rowRange, const IndexRange colRange, const double subMat)</argsstring>
+        <name>setSubMatrix</name>
+        <param>
+          <type>iDynTreeMatrixType &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>rowRange</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>colRange</declname>
+        </param>
+        <param>
+          <type>const double</type>
+          <declname>subMat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="382" column="13" bodyfile="iDynTree/EigenHelpers.h" bodystart="382" bodyend="395"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1acab405374af27aa1405539284ac1c79a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename iDynTreeMatrixType</type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>void iDynTree::setSubMatrixToIdentity</definition>
+        <argsstring>(iDynTreeMatrixType &amp;mat, const IndexRange rowRange, const IndexRange colRange)</argsstring>
+        <name>setSubMatrixToIdentity</name>
+        <param>
+          <type>iDynTreeMatrixType &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>rowRange</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>colRange</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="398" column="13" bodyfile="iDynTree/EigenHelpers.h" bodystart="398" bodyend="412"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a05bb9e8c80231289997f79ffc0b2e97c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename iDynTreeMatrixType</type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>void iDynTree::setSubMatrixToMinusIdentity</definition>
+        <argsstring>(iDynTreeMatrixType &amp;mat, const IndexRange rowRange, const IndexRange colRange)</argsstring>
+        <name>setSubMatrixToMinusIdentity</name>
+        <param>
+          <type>iDynTreeMatrixType &amp;</type>
+          <declname>mat</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>rowRange</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>colRange</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="415" column="13" bodyfile="iDynTree/EigenHelpers.h" bodystart="415" bodyend="429"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a6dd6e3fecb51492464bb6648090d9785" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>unsigned int</type>
+            <declname>size</declname>
+            <defname>size</defname>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>void iDynTree::setSubVector</definition>
+        <argsstring>(VectorDynSize &amp;vec, const IndexRange range, const VectorFixSize&lt; size &gt; &amp;subVec)</argsstring>
+        <name>setSubVector</name>
+        <param>
+          <type>VectorDynSize &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>range</declname>
+        </param>
+        <param>
+          <type>const VectorFixSize&lt; size &gt; &amp;</type>
+          <declname>subVec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="433" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="433" bodyend="437"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1ac065bee2dbb9521e07df4d769992ccd6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void iDynTree::setSubVector</definition>
+        <argsstring>(VectorDynSize &amp;vec, const IndexRange range, double subVec)</argsstring>
+        <name>setSubVector</name>
+        <param>
+          <type>VectorDynSize &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>range</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>subVec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="439" column="13" bodyfile="iDynTree/EigenHelpers.h" bodystart="439" bodyend="444"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a60fc528e9cb5bb8f0a41ad51ae464ac5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void iDynTree::setSubVector</definition>
+        <argsstring>(VectorDynSize &amp;vec, const IndexRange range, const SpatialMotionVector &amp;twist)</argsstring>
+        <name>setSubVector</name>
+        <param>
+          <type>VectorDynSize &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>range</declname>
+        </param>
+        <param>
+          <type>const SpatialMotionVector &amp;</type>
+          <declname>twist</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="447" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="447" bodyend="452"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a6c26a20e65041a0023677f35f84563f4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void iDynTree::setSubVector</definition>
+        <argsstring>(VectorDynSize &amp;vec, const IndexRange range, const SpatialForceVector &amp;wrench)</argsstring>
+        <name>setSubVector</name>
+        <param>
+          <type>VectorDynSize &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>range</declname>
+        </param>
+        <param>
+          <type>const SpatialForceVector &amp;</type>
+          <declname>wrench</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="455" column="1" bodyfile="iDynTree/EigenHelpers.h" bodystart="455" bodyend="460"/>
+      </memberdef>
+      <memberdef kind="function" id="EigenHelpers_8h_1a3707e4cd79954877014299710fee2607" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>void iDynTree::setSubVector</definition>
+        <argsstring>(VectorDynSize &amp;vec, const IndexRange range, const T &amp;subVec)</argsstring>
+        <name>setSubVector</name>
+        <param>
+          <type>VectorDynSize &amp;</type>
+          <declname>vec</declname>
+        </param>
+        <param>
+          <type>const IndexRange</type>
+          <declname>range</declname>
+        </param>
+        <param>
+          <type>const T &amp;</type>
+          <declname>subVec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="iDynTree/EigenHelpers.h" line="463" column="13" bodyfile="iDynTree/EigenHelpers.h" bodystart="463" bodyend="467"/>
+      </memberdef>
+      </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="iDynTree/EigenHelpers.h"/>
+  </compounddef>
+</doxygen>

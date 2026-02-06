@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>iDynTree/ModelTestUtils.h file | iDynTree master</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,400i,600,600i%7CSource+Code+Pro:400,400i,600" />
+  <link rel="stylesheet" href="m-dark+documentation.compiled.css" />
+  <link rel="icon" href="favicon-dark.png" type="image/png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#22272e" />
+</head>
+<body>
+<header><nav id="navigation">
+  <div class="m-container">
+    <div class="m-row">
+      <span id="m-navbar-brand" class="m-col-t-8 m-col-m-none m-left-m">
+        <a href="./index.html">iDynTree</a> <span class="m-breadcrumb">|</span> <a href="index.html" class="m-thin">master</a>
+      </span>
+      <div class="m-col-t-4 m-hide-m m-text-right m-nopadr">
+        <a href="#search" class="m-doc-search-icon" title="Search" onclick="return showSearch()"><svg style="height: 0.9rem;" viewBox="0 0 16 16">
+          <path id="m-doc-search-icon-path" d="m6 0c-3.31 0-6 2.69-6 6 0 3.31 2.69 6 6 6 1.49 0 2.85-0.541 3.89-1.44-0.0164 0.338 0.147 0.759 0.5 1.15l3.22 3.79c0.552 0.614 1.45 0.665 2 0.115 0.55-0.55 0.499-1.45-0.115-2l-3.79-3.22c-0.392-0.353-0.812-0.515-1.15-0.5 0.895-1.05 1.44-2.41 1.44-3.89 0-3.31-2.69-6-6-6zm0 1.56a4.44 4.44 0 0 1 4.44 4.44 4.44 4.44 0 0 1-4.44 4.44 4.44 4.44 0 0 1-4.44-4.44 4.44 4.44 0 0 1 4.44-4.44z"/>
+        </svg></a>
+        <a id="m-navbar-show" href="#navigation" title="Show navigation"></a>
+        <a id="m-navbar-hide" href="#" title="Hide navigation"></a>
+      </div>
+      <div id="m-navbar-collapse" class="m-col-t-12 m-show-m m-col-m-none m-right-m">
+        <div class="m-row">
+          <ol class="m-col-t-6 m-col-m-none">
+            <li><a href="pages.html">Pages</a></li>
+            <li><a href="annotated.html">Classes</a></li>
+            <li><a href="files.html">Files</a></li>
+          </ol>
+          <ol class="m-col-t-6 m-col-m-none" start="4">
+            <li>
+              <a href="pages.html">Versions</a>
+              <ol>
+                <li><a href="./index.html">Master</a></li>
+              </ol>
+            </li>
+            <li>
+              <a href="pages.html">Contacts</a>
+              <ol>
+                <li><a href="https://github.com/robotology/idyntree">GitHub</a></li>
+                <li><a href="https://www.iit.it/web/ami/">Lab website</a></li>
+              </ol>
+            </li>
+            <li class="m-show-m"><a href="#search" class="m-doc-search-icon" title="Search" onclick="return showSearch()"><svg style="height: 0.9rem;" viewBox="0 0 16 16">
+              <use href="#m-doc-search-icon-path" />
+            </svg></a></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav></header>
+<main><article>
+  <div class="m-container m-container-inflatable">
+    <div class="m-row">
+      <div class="m-col-l-10 m-push-l-1">
+        <h1>
+          <span class="m-breadcrumb"><a href="dir_6cbc0da72a45ae4a04ea9a67ef3f69a4.html">iDynTree</a>/</span>ModelTestUtils.h <span class="m-thin">file</span>
+        </h1>
+        <p><span></span></p>
+        <nav class="m-block m-default">
+          <h3>Contents</h3>
+          <ul>
+            <li>
+              Reference
+              <ul>
+                <li><a href="#namespaces">Namespaces</a></li>
+                <li><a href="#enum-members">Enums</a></li>
+                <li><a href="#func-members">Functions</a></li>
+                <li><a href="#var-members">Variables</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+        <section id="namespaces">
+          <h2><a href="#namespaces">Namespaces</a></h2>
+          <dl class="m-doc">
+            <dt>namespace <a href="namespaceiDynTree.html" class="m-doc">iDynTree</a></dt>
+            <dd><span></span></dd>
+          </dl>
+        </section>
+        <section id="enum-members">
+          <h2><a href="#enum-members">Enums</a></h2>
+          <dl class="m-doc">
+            <dt id="a2bcdae04682df042522f84e1d32573a7">
+              <span class="m-doc-wrap-bumper">enum <a href="#a2bcdae04682df042522f84e1d32573a7" class="m-doc-self">JointTypes</a>: unsigned int { </span><span class="m-doc-wrap"><a href="#a2bcdae04682df042522f84e1d32573a7a3c08d0d44f61d98e21ccb9ec424423d9" class="m-doc">JOINT_FIXED</a> = 1 &lt;&lt; 0,
+              <a href="#a2bcdae04682df042522f84e1d32573a7a89707c27d3a57aa643323ca0666902dc" class="m-doc">JOINT_REVOLUTE</a> = 1 &lt;&lt; 1,
+              <a href="#a2bcdae04682df042522f84e1d32573a7ab384e38147a05edd9a4064e45bee473e" class="m-doc">JOINT_PRISMATIC</a> = 1 &lt;&lt; 2,
+              <a href="#a2bcdae04682df042522f84e1d32573a7a359e4c290649bb8c74b43d86489a98fc" class="m-doc">JOINT_REVOLUTE_SO2</a> = 1 &lt;&lt; 3,
+              <a href="#a2bcdae04682df042522f84e1d32573a7a9ebdbd2c8b1e85a49b05781cc821f088" class="m-doc">JOINT_SPHERICAL</a> = 1 &lt;&lt; 4 }</span>
+            </dt>
+            <dd>Bitfield enum for selecting joint types in random model generation.</dd>
+          </dl>
+        </section>
+        <section id="func-members">
+          <h2><a href="#func-members">Functions</a></h2>
+          <dl class="m-doc">
+            <dt id="ae3c9d8004d8849d347af71dfbbc998f1">
+              <span class="m-doc-wrap-bumper">auto <a href="#ae3c9d8004d8849d347af71dfbbc998f1" class="m-doc-self">getRandomLink</a>(</span><span class="m-doc-wrap">) -&gt; Link</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="a8c8b8402523935bbb29f27cca71633ac">
+              <span class="m-doc-wrap-bumper">void <a href="#a8c8b8402523935bbb29f27cca71633ac" class="m-doc-self">addRandomLinkToModel</a>(</span><span class="m-doc-wrap">Model&amp; model,
+              std::string parentLink,
+              std::string newLinkName,
+              unsigned int allowedJointTypes = SIMPLE_JOINT_TYPES)</span>
+            </dt>
+            <dd>Add a random link with random model.</dd>
+            <dt>
+              <span class="m-doc-wrap-bumper"><a href="#aeb084c1b6b7d711be52d84c5a075f915" class="m-doc">IDYNTREE_DEPRECATED_WITH_MSG</a>(</span><span class="m-doc-wrap">&quot;Use addRandomLinkToModel variant that takes in input the &quot; &quot;allowedJointTypes as bitset.&quot;) inline void addRandomLinkToModel(Model &amp;model</span>
+            </dt>
+            <dd>Add a random link with random model.</dd>
+            <dt id="a94be02ff467c385a480a66a1ae46795d">
+              <span class="m-doc-wrap-bumper"><a href="#a94be02ff467c385a480a66a1ae46795d" class="m-doc-self">if</a>(</span><span class="m-doc-wrap">onlyRevoluteJoints)</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="a00a0a4ee7187c1554ab15deea52df3ae">
+              <span class="m-doc-wrap-bumper">auto <a href="#a00a0a4ee7187c1554ab15deea52df3ae" class="m-doc-self">addRandomLinkToModel</a>(</span><span class="m-doc-wrap">model,
+              parentLink,
+              newLinkName,
+              allowedJointTypes) -&gt; return</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="abbc9efd0eed3caf7826a0f67056972f8">
+              <span class="m-doc-wrap-bumper">void <a href="#abbc9efd0eed3caf7826a0f67056972f8" class="m-doc-self">addRandomAdditionalFrameToModel</a>(</span><span class="m-doc-wrap">Model&amp; model,
+              std::string parentLink,
+              std::string newFrameName)</span>
+            </dt>
+            <dd>Add a random additional frame to a model model.</dd>
+            <dt id="a6480b737c82af8b72b95857960254bad">
+              <span class="m-doc-wrap-bumper">auto <a href="#a6480b737c82af8b72b95857960254bad" class="m-doc-self">getRandomLinkIndexOfModel</a>(</span><span class="m-doc-wrap">const Model&amp; model) -&gt; LinkIndex</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="a75223c9a86126d90e70857cc48ff302e">
+              <span class="m-doc-wrap-bumper">auto <a href="#a75223c9a86126d90e70857cc48ff302e" class="m-doc-self">getRandomLinkOfModel</a>(</span><span class="m-doc-wrap">const Model&amp; model) -&gt; std::string</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="a2f8e6bff5b6a359c5bb88792dde90ac3">
+              <span class="m-doc-wrap-bumper">auto <a href="#a2f8e6bff5b6a359c5bb88792dde90ac3" class="m-doc-self">int2string</a>(</span><span class="m-doc-wrap">int i) -&gt; std::string</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt>
+              <span class="m-doc-wrap-bumper">auto <a href="#a6be6dbbfd7e26ec48860775137fe7fd8" class="m-doc">getRandomModel</a>(</span><span class="m-doc-wrap">unsigned int nrOfJoints,
+              size_t nrOfAdditionalFrames = 10,
+              unsigned int allowedJointTypes = SIMPLE_JOINT_TYPES) -&gt; Model</span>
+            </dt>
+            <dd>Generate a random model with the specified number of joints and additional frames.</dd>
+            <dt>
+              <span class="m-doc-wrap-bumper">auto <a href="#a20caf6d53482cbe05ce5715ccc1cc1a3" class="m-doc">getRandomChain</a>(</span><span class="m-doc-wrap">unsigned int nrOfJoints,
+              size_t nrOfAdditionalFrames = 10,
+              unsigned int allowedJointTypes = SIMPLE_JOINT_TYPES) -&gt; Model</span>
+            </dt>
+            <dd>Generate a random chain (sequential links) with the specified number of joints and additional frames.</dd>
+            <dt id="af626f8f7b3fe718408f86c347bf2d807">
+              <span class="m-doc-wrap-bumper"><a href="#af626f8f7b3fe718408f86c347bf2d807" class="m-doc-self">IDYNTREE_DEPRECATED_WITH_MSG</a>(</span><span class="m-doc-wrap">&quot;Use getRandomModel variant that takes in input the allowedJointTypes &quot; &quot;as bitset.&quot;) inline Model getRandomModel(unsigned int nrOfJoints</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="aba0bd51435e4a8cb224c66ef3df112c8">
+              <span class="m-doc-wrap-bumper">auto <a href="#aba0bd51435e4a8cb224c66ef3df112c8" class="m-doc-self">getRandomModel</a>(</span><span class="m-doc-wrap">nrOfJoints,
+              nrOfAdditionalFrames,
+              allowedJointTypes) -&gt; return</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="a15994534af6e123a3e159dcf00f0b71f">
+              <span class="m-doc-wrap-bumper"><a href="#a15994534af6e123a3e159dcf00f0b71f" class="m-doc-self">IDYNTREE_DEPRECATED_WITH_MSG</a>(</span><span class="m-doc-wrap">&quot;Use getRandomChain variant that takes in input the allowedJointTypes &quot; &quot;as bitset.&quot;) inline Model getRandomChain(unsigned int nrOfJoints</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="ae51b6e18daeb99c658fe34608e1b449c">
+              <span class="m-doc-wrap-bumper">auto <a href="#ae51b6e18daeb99c658fe34608e1b449c" class="m-doc-self">getRandomChain</a>(</span><span class="m-doc-wrap">nrOfJoints,
+              nrOfAdditionalFrames,
+              allowedJointTypes) -&gt; return</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt>
+              <span class="m-doc-wrap-bumper">void <a href="#aff4391c79fb7cd4b59feed20b012d1d5" class="m-doc">getRandomJointPositions</a>(</span><span class="m-doc-wrap">VectorDynSize&amp; vec,
+              const Model&amp; model)</span>
+            </dt>
+            <dd>Get random joint position consistently with the limits of the model.</dd>
+            <dt>
+              <span class="m-doc-wrap-bumper"><a href="#add856b2ed3d5934e7c102377c4d32e2f" class="m-doc">IDYNTREE_DEPRECATED_WITH_MSG</a>(</span><span class="m-doc-wrap">&quot;This function does not work properly with RevoluteSO2Joint joints. &quot; &quot;Use the version that takes a Model parameter instead.&quot;) inline bool getRandomInverseDynamicsInputs(FreeFloatingPos &amp;pos <span class="m-label m-danger">deprecated</span></span>
+            </dt>
+            <dd>Get random robot positions, velocities and accelerations and external wrenches to be given as an input to InverseDynamics.</dd>
+            <dt id="a4e3079603e27d3b8fabda9b9d12d7794">
+              <span class="m-doc-wrap-bumper">auto <a href="#a4e3079603e27d3b8fabda9b9d12d7794" class="m-doc-self">baseVel</a>(</span><span class="m-doc-wrap">) -&gt; vel</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="af88b0f645a90e7d5e8b5623f4371216d">
+              <span class="m-doc-wrap-bumper">auto <a href="#af88b0f645a90e7d5e8b5623f4371216d" class="m-doc-self">baseAcc</a>(</span><span class="m-doc-wrap">) -&gt; acc</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="a2c7f3e5f4e9c100085651647b90e2f47">
+              <span class="m-doc-wrap-bumper"><a href="#a2c7f3e5f4e9c100085651647b90e2f47" class="m-doc-self">for</a>(</span><span class="m-doc-wrap">)</span>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="a6dfdcf7499dff86e08695945132e8b3a">
+              <span class="m-doc-wrap-bumper">auto <a href="#a6dfdcf7499dff86e08695945132e8b3a" class="m-doc-self">getRandomInverseDynamicsInputs</a>(</span><span class="m-doc-wrap">const Model&amp; model,
+              FreeFloatingPos&amp; pos,
+              FreeFloatingVel&amp; vel,
+              FreeFloatingAcc&amp; acc,
+              LinkNetExternalWrenches&amp; extWrenches) -&gt; bool</span>
+            </dt>
+            <dd>Get random robot positions, velocities and accelerations and external wrenches to be given as an input to InverseDynamics.</dd>
+          </dl>
+        </section>
+        <section id="var-members">
+          <h2><a href="#var-members">Variables</a></h2>
+          <dl class="m-doc">
+            <dt id="a58a0753df108d195a8c90ff75805b397">
+              const unsigned int <a href="#a58a0753df108d195a8c90ff75805b397" class="m-doc-self">SIMPLE_JOINT_TYPES</a>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="a839997025ffcdd75bf67981792b456aa">
+              const unsigned int <a href="#a839997025ffcdd75bf67981792b456aa" class="m-doc-self">ALL_JOINT_TYPES</a>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="a50332f4f0881863d3c8fe60270977b03">
+              std::string <a href="#a50332f4f0881863d3c8fe60270977b03" class="m-doc-self">parentLink</a>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="ad4e794e26402841e622af3968e401783">
+              std::string std::string <a href="#ad4e794e26402841e622af3968e401783" class="m-doc-self">newLinkName</a>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="ad7d1604f483d792ab79f447581053440">
+              std::string std::string bool <a href="#ad7d1604f483d792ab79f447581053440" class="m-doc-self">onlyRevoluteJoints</a>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="a510d2130bd9378178388e9bfe4dbafc1">
+              size_t <a href="#a510d2130bd9378178388e9bfe4dbafc1" class="m-doc-self">nrOfAdditionalFrames</a>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="a078a046385e4661e6ab9048262f8f3a0">
+              FreeFloatingVel&amp; <a href="#a078a046385e4661e6ab9048262f8f3a0" class="m-doc-self">vel</a>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="ae8ac2dfe482bafffcec9d9decdacd7ac">
+              FreeFloatingVel FreeFloatingAcc&amp; <a href="#ae8ac2dfe482bafffcec9d9decdacd7ac" class="m-doc-self">acc</a>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="ae78f4a8504b83a40f13da1bedf1d7247">
+              FreeFloatingVel FreeFloatingAcc LinkNetExternalWrenches&amp; <a href="#ae78f4a8504b83a40f13da1bedf1d7247" class="m-doc-self">extWrenches</a>
+            </dt>
+            <dd><span></span></dd>
+            <dt id="a89ed543bac51135b0b8c32bb0978dd46">
+              return <a href="#a89ed543bac51135b0b8c32bb0978dd46" class="m-doc-self">true</a>
+            </dt>
+            <dd><span></span></dd>
+          </dl>
+        </section>
+        <section>
+          <h2>Function documentation</h2>
+          <section class="m-doc-details" id="aeb084c1b6b7d711be52d84c5a075f915"><div>
+            <h3>
+              <span class="m-doc-wrap-bumper"> </span><span class="m-doc-wrap"><span class="m-doc-wrap-bumper"><a href="#aeb084c1b6b7d711be52d84c5a075f915" class="m-doc-self">IDYNTREE_DEPRECATED_WITH_MSG</a>(</span><span class="m-doc-wrap">&quot;Use addRandomLinkToModel variant that takes in input the &quot; &quot;allowedJointTypes as bitset.&quot;) inline void addRandomLinkToModel(Model &amp;model</span></span>
+            </h3>
+            <p>Add a random link with random model.</p>
+<p>This version is deprecated as it can only permit to either add revolute, prismatic and fixed joints (when onlyRevoluteJoints=false) or only revolute (when onlyRevoluteJoints=true). Please migrate to use addRandomLinkToModel in which the fourth argument is an unsigned int</p>
+          </div></section>
+          <section class="m-doc-details" id="a6be6dbbfd7e26ec48860775137fe7fd8"><div>
+            <h3>
+              <span class="m-doc-wrap-bumper">Model </span><span class="m-doc-wrap"><span class="m-doc-wrap-bumper"><a href="#a6be6dbbfd7e26ec48860775137fe7fd8" class="m-doc-self">getRandomModel</a>(</span><span class="m-doc-wrap">unsigned int nrOfJoints,
+              size_t nrOfAdditionalFrames = 10,
+              unsigned int allowedJointTypes = SIMPLE_JOINT_TYPES)</span></span>
+            </h3>
+            <p>Generate a random model with the specified number of joints and additional frames.</p>
+            <table class="m-table m-fullwidth m-flat">
+              <thead>
+                <tr><th colspan="2">Parameters</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="width: 1%">nrOfJoints</td>
+                  <td>Number of joints to add to the model</td>
+                </tr>
+                <tr>
+                  <td>nrOfAdditionalFrames</td>
+                  <td>Number of additional frames to add (default: 10)</td>
+                </tr>
+                <tr>
+                  <td>allowedJointTypes</td>
+                  <td>Bitfield specifying which joint types to include (default: Fixed, Revolute, Prismatic)</td>
+                </tr>
+              </tbody>
+            </table>
+<p>Example usage:</p><ul><li>getRandomModel(5) // Uses default joint types (Fixed, Revolute, Prismatic)</li><li>getRandomModel(5, 10, JOINT_REVOLUTE | JOINT_PRISMATIC) // Only revolute and prismatic joints</li><li>getRandomModel(5, 10, JOINT_REVOLUTE) // Only revolute joints</li><li>getRandomModel(5, 10, SIMPLE_JOINT_TYPES | JOINT_REVOLUTE_SO2) // All joint types including SO2</li><li>getRandomModel(5, 10, ALL_JOINT_TYPES) // All available joint types including Spherical</li></ul>
+          </div></section>
+          <section class="m-doc-details" id="a20caf6d53482cbe05ce5715ccc1cc1a3"><div>
+            <h3>
+              <span class="m-doc-wrap-bumper">Model </span><span class="m-doc-wrap"><span class="m-doc-wrap-bumper"><a href="#a20caf6d53482cbe05ce5715ccc1cc1a3" class="m-doc-self">getRandomChain</a>(</span><span class="m-doc-wrap">unsigned int nrOfJoints,
+              size_t nrOfAdditionalFrames = 10,
+              unsigned int allowedJointTypes = SIMPLE_JOINT_TYPES)</span></span>
+            </h3>
+            <p>Generate a random chain (sequential links) with the specified number of joints and additional frames.</p>
+            <table class="m-table m-fullwidth m-flat">
+              <thead>
+                <tr><th colspan="2">Parameters</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="width: 1%">nrOfJoints</td>
+                  <td>Number of joints to add to the chain</td>
+                </tr>
+                <tr>
+                  <td>nrOfAdditionalFrames</td>
+                  <td>Number of additional frames to add (default: 10)</td>
+                </tr>
+                <tr>
+                  <td>allowedJointTypes</td>
+                  <td>Bitfield specifying which joint types to include (default: Fixed, Revolute, Prismatic)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div></section>
+          <section class="m-doc-details" id="aff4391c79fb7cd4b59feed20b012d1d5"><div>
+            <h3>
+              <span class="m-doc-wrap-bumper">void </span><span class="m-doc-wrap"><span class="m-doc-wrap-bumper"><a href="#aff4391c79fb7cd4b59feed20b012d1d5" class="m-doc-self">getRandomJointPositions</a>(</span><span class="m-doc-wrap">VectorDynSize&amp; vec,
+              const Model&amp; model)</span></span>
+            </h3>
+            <p>Get random joint position consistently with the limits of the model.</p>
+<p>If the input vector has the wrong size, it will be resized.</p>
+          </div></section>
+          <section class="m-doc-details" id="add856b2ed3d5934e7c102377c4d32e2f"><div>
+            <h3>
+              <span class="m-doc-wrap-bumper"> </span><span class="m-doc-wrap"><span class="m-doc-wrap-bumper"><a href="#add856b2ed3d5934e7c102377c4d32e2f" class="m-doc-self">IDYNTREE_DEPRECATED_WITH_MSG</a>(</span><span class="m-doc-wrap">&quot;This function does not work properly with RevoluteSO2Joint joints. &quot; &quot;Use the version that takes a Model parameter instead.&quot;) inline bool getRandomInverseDynamicsInputs(FreeFloatingPos &amp;pos</span></span>
+            </h3>
+            <p>Get random robot positions, velocities and accelerations and external wrenches to be given as an input to InverseDynamics.</p>
+<aside class="m-note m-danger"><h4><a href="deprecated.html#_deprecated000001" class="m-doc">Deprecated</a></h4><p>This function does not work properly with <a href="classiDynTree_1_1RevoluteSO2Joint.html" class="m-doc">RevoluteSO2Joint</a> joints. Use the version that takes a <a href="classiDynTree_1_1Model.html" class="m-doc">Model</a> parameter instead.</p></aside>
+          </div></section>
+        </section>
+      </div>
+    </div>
+  </div>
+</article></main>
+<div class="m-doc-search" id="search">
+  <a href="#!" onclick="return hideSearch()"></a>
+  <div class="m-container">
+    <div class="m-row">
+      <div class="m-col-m-8 m-push-m-2">
+        <div class="m-doc-search-header m-text m-small">
+          <div><span class="m-label m-default">Tab</span> / <span class="m-label m-default">T</span> to search, <span class="m-label m-default">Esc</span> to close</div>
+          <div id="search-symbolcount">&hellip;</div>
+        </div>
+        <div class="m-doc-search-content">
+          <form>
+            <input type="search" name="q" id="search-input" placeholder="Loading &hellip;" disabled="disabled" autofocus="autofocus" autocomplete="off" spellcheck="false" />
+          </form>
+          <noscript class="m-text m-danger m-text-center">Unlike everything else in the docs, the search functionality <em>requires</em> JavaScript.</noscript>
+          <div id="search-help" class="m-text m-dim m-text-center">
+            <p class="m-noindent">Search for symbols, directories, files, pages or
+            modules. You can omit any prefix from the symbol or file path; adding a
+            <code>:</code> or <code>/</code> suffix lists all members of given symbol or
+            directory.</p>
+            <p class="m-noindent">Use <span class="m-label m-dim">&darr;</span>
+            / <span class="m-label m-dim">&uarr;</span> to navigate through the list,
+            <span class="m-label m-dim">Enter</span> to go.
+            <span class="m-label m-dim">Tab</span> autocompletes common prefix, you can
+            copy a link to the result using <span class="m-label m-dim">⌘</span>
+            <span class="m-label m-dim">L</span> while <span class="m-label m-dim">⌘</span>
+            <span class="m-label m-dim">M</span> produces a Markdown link.</p>
+          </div>
+          <div id="search-notfound" class="m-text m-warning m-text-center">Sorry, nothing was found.</div>
+          <ul id="search-results"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="search-v2.js"></script>
+<script src="searchdata-v2.js" async="async"></script>
+<footer><nav>
+  <div class="m-container">
+    <div class="m-row">
+      <div class="m-col-l-10 m-push-l-1">
+        <p>iDynTree documentation. Licensed under the <a href="https://spdx.org/licenses/BSD-3-Clause.html">BSD-3-Clause</a>. Project maintained by the <a href="https://www.iit.it/web/ami/">Artificial and Mechanical Intelligence Lab</a>. Contact the team via <a href="https://github.com/robotology/idyntree/issues/new">GitHub</a>.<br />Generated by <a href="https://doxygen.org/">Doxygen</a> 1.9.1 and <a href="https://mcss.mosra.cz/">m.css</a>.
+      </div>
+    </div>
+  </div>
+</nav></footer>
+</body>
+</html>
